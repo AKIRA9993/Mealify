@@ -1,0 +1,493 @@
+/* ===================dark mode toggle==================== */
+/* Dark mode toggle in mobile view */
+@media (max-width: 768px) {
+    .dark-toggle,
+    .light-toggle {
+        font-size: 1rem;
+        padding: 6px;
+    }
+}
+
+
+
+/* =================== TABLET AND DESKTOP (1024px and below) =================== */
+@media (max-width: 1024px) {
+    /* Navbar adjustments */
+    .navbar {
+        padding: 0 60px;
+    }
+    
+    /* Home section */
+    .home {
+        padding: 120px 60px 80px;
+        gap: 40px;
+    }
+    
+    .home-content h1 {
+        font-size: 3.5rem;
+    }
+    
+    /* Chefs section */
+    .chefs {
+        padding: 80px 60px;
+    }
+    
+    /* Gallery adjustments */
+    .gallery {
+        padding: 80px 60px;
+    }
+    
+    #gallery {
+        column-count: 2;
+        column-gap: 15px;
+    }
+    
+    /* Contact section */
+    .contact-section {
+        padding: 80px 60px;
+    }
+    
+    .map-container {
+        width: 100%;
+        max-width: 900px;
+        padding: 60px;
+    }
+    
+    .contact-form {
+        padding: 60px;
+    }
+}
+
+/* =================== TABLET (768px and below) =================== */
+@media (max-width: 768px) {
+    /* Navbar */
+    .navbar {
+        padding: 0 40px;
+        height: 70px;
+    }
+    
+    .navbar-brand a {
+        font-size: 1.5rem;
+    }
+    
+    .navbar-nav {
+        gap: 15px;
+        font-size: 14px;
+    }
+    
+    /* Home section */
+    .home {
+        flex-direction: column;
+        padding: 100px 40px 60px;
+        gap: 40px;
+        text-align: center;
+    }
+    
+    .home-content {
+        max-width: 100%;
+        order: 2;
+    }
+    
+    .home-content h1 {
+        font-size: 3rem;
+    }
+    
+    .home-content p {
+        max-width: 100%;
+        font-size: 1rem;
+    }
+    
+    .home-buttons {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+    
+    .home-img {
+        order: 1;
+    }
+    
+    .home-img img {
+        max-width: 300px;
+        height: 300px;
+    }
+    
+    /* Chefs section */
+    .chefs {
+        padding: 60px 40px;
+    }
+    
+    .chefs-header p {
+        font-size: 40px;
+    }
+    
+    .chefs-grid {
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+    }
+    
+    /* Gallery */
+    .gallery {
+        padding: 60px 40px;
+    }
+    
+    .gallery-header p {
+        font-size: 40px;
+    }
+    
+    #gallery {
+        column-count: 2;
+        column-gap: 15px;
+    }
+    
+    .gallery-grid {
+        margin-bottom: 15px;
+    }
+    
+    /* Contact section */
+    .contact-section {
+        padding: 60px 40px;
+    }
+    
+    .contact-header p {
+        font-size: 40px;
+    }
+    
+    .map-container {
+        padding: 40px;
+        height: 400px;
+    }
+    
+    .contact-info {
+        grid-template-columns: 1fr;
+        height: auto;
+        gap: 20px;
+    }
+    
+    .contact-form {
+        padding: 40px;
+    }
+}
+
+/* =================== MOBILE (480px and below) =================== */
+@media (max-width: 480px) {
+    /* Navbar */
+    .navbar {
+        padding: 0 20px;
+        height: 60px;
+        flex-wrap: wrap;
+    }
+    
+    .navbar-brand a {
+        font-size: 1.2rem;
+    }
+    
+    .navbar-nav {
+        gap: 10px;
+        font-size: 12px;
+        flex-wrap: wrap;
+    }
+    
+    .navbar-nav li a {
+        padding: 5px 8px;
+        font-size: 12px;
+    }
+    
+    /* Home section */
+    .home {
+        padding: 80px 20px 40px;
+        gap: 30px;
+    }
+    
+    .home-content h1 {
+        font-size: 2.5rem;
+        line-height: 1.1;
+    }
+    
+    .home-content p {
+        font-size: 0.9rem;
+        margin-bottom: 30px;
+    }
+    
+    .home-buttons {
+        gap: 15px;
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .book-table-btn {
+        padding: 10px 20px;
+        font-size: 14px;
+    }
+    
+    .watch-video-btn span {
+        font-size: 14px;
+    }
+    
+    .watch-video-btn .play-icon {
+        width: 35px;
+        height: 35px;
+        font-size: 14px;
+    }
+    
+    .home-img img {
+        max-width: 250px;
+        height: 250px;
+    }
+    
+    /* Chefs section */
+    .chefs {
+        padding: 40px 20px;
+    }
+    
+    .chefs-header p {
+        font-size: 35px;
+    }
+    
+    .chefs-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+    
+    .chef-info {
+        padding: 20px;
+    }
+    
+    .chef-info h3 {
+        font-size: 16px;
+    }
+    
+    .chef-role {
+        font-size: 12px;
+    }
+    
+    .chef-description {
+        font-size: 12px;
+    }
+    
+    /* Gallery */
+    .gallery {
+        padding: 40px 20px;
+    }
+    
+    .gallery-header p {
+        font-size: 35px;
+    }
+    
+    #gallery {
+        column-count: 1;
+        column-gap: 0;
+    }
+    
+    .gallery-grid {
+        margin-bottom: 15px;
+    }
+    
+    .overlay {
+        padding: 15px 10px;
+    }
+    
+    .overlay h3 {
+        font-size: 1.2em;
+        margin-bottom: 8px;
+    }
+    
+    .overlay p {
+        font-size: 0.9em;
+    }
+    
+    /* Contact section */
+    .contact-section {
+        padding: 40px 20px;
+    }
+    
+    .contact-header p {
+        font-size: 35px;
+    }
+    
+    .map-container {
+        padding: 20px;
+        height: 300px;
+    }
+    
+    .contact-info {
+        padding: 10px;
+        gap: 15px;
+    }
+    
+    .card {
+        padding: 15px;
+        grid-template-columns: 1fr;
+        grid-template-rows: auto auto;
+        text-align: center;
+        gap: 10px;
+    }
+    
+    .card-icon {
+        font-size: 1.5rem;
+        margin-bottom: 10px;
+    }
+    
+    .card-content {
+        font-size: 12px;
+    }
+    
+    .card-content h3 {
+        font-size: 14px;
+        margin-bottom: 5px;
+    }
+    
+    .contact-form {
+        padding: 20px;
+    }
+    
+    .contact-form input,
+    .contact-form textarea {
+        font-size: 12px;
+        padding: 10px;
+        margin-bottom: 15px;
+    }
+    
+    .contact-form button {
+        padding: 10px 20px;
+        font-size: 14px;
+    }
+}
+
+/* =================== EXTRA SMALL MOBILE (360px and below) =================== */
+@media (max-width: 360px) {
+    .navbar {
+        padding: 0 15px;
+        height: 50px;
+    }
+    
+    .navbar-brand a {
+        font-size: 1rem;
+    }
+    
+    .navbar-nav {
+        gap: 8px;
+        font-size: 10px;
+    }
+    
+    .home {
+        padding: 70px 15px 30px;
+    }
+    
+    .home-content h1 {
+        font-size: 2rem;
+    }
+    
+    .home-content p {
+        font-size: 0.8rem;
+    }
+    
+    .home-img img {
+        max-width: 200px;
+        height: 200px;
+    }
+    
+    .chefs {
+        padding: 30px 15px;
+    }
+    
+    .chefs-header p {
+        font-size: 30px;
+    }
+    
+    .gallery {
+        padding: 30px 15px;
+    }
+    
+    .gallery-header p {
+        font-size: 30px;
+    }
+    
+    .contact-section {
+        padding: 30px 15px;
+    }
+    
+    .contact-header p {
+        font-size: 30px;
+    }
+    
+    .map-container {
+        padding: 15px;
+        height: 250px;
+    }
+    
+    .contact-form {
+        padding: 15px;
+    }
+}
+
+/* Responsive Design for Footer */
+@media (max-width: 1024px) {
+    .footer {
+        padding: 50px 60px 25px;
+    }
+    
+    .footer-content {
+        grid-template-columns: 1fr 1fr;
+        gap: 30px;
+    }
+}
+
+@media (max-width: 768px) {
+    .footer {
+        padding: 40px 40px 20px;
+    }
+    
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+    
+    .footer-brand-header {
+        justify-content: center;
+        text-align: center;
+    }
+    
+    .footer-brand {
+        text-align: center;
+    }
+    
+    .footer-brand .social-icons {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .footer {
+        padding: 30px 20px 15px;
+    }
+    
+    .footer-content {
+        gap: 25px;
+    }
+    
+    .footer-brand img {
+        width: 35px;
+        height: 35px;
+    }
+    
+    .footer-brand a {
+        font-size: 1.5rem;
+    }
+    
+    .subscribe form {
+        gap: 12px;
+    }
+    
+    .subscribe input,
+    .subscribe button {
+        padding: 10px 12px;
+        font-size: 13px;
+    }
+    
+    .quick-links h3,
+    .get-in-touch h3,
+    .subscribe h3 {
+        font-size: 16px;
+    }
+}
